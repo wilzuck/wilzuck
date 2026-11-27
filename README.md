@@ -12,7 +12,7 @@ Tech Lead chez EasyVista (plateforme ITSM), j'intègre l'IA générative en prod
 - **Leadership technique** : encadrement d'une équipe de 4 développeurs, choix d'architecture, qualité du code
 
 ## Produits que je construis à côté
-- **[WaMarcket](https://wamarcket.com)** : boutiques en ligne connectées à WhatsApp pour les commerçants d'Afrique de l'Ouest — +1 500 vendeurs inscrits (Bénin, Côte d'Ivoire, Togo, Sénégal), assistant IA (RAG) et fiches produits remplies par IA
+- **[WaMarcket](https://wamarcket.com)** : boutiques en ligne connectées à WhatsApp pour les commerçants d'Afrique de l'Ouest — +1 500 vendeurs inscrits au Béninnextessionprochaine en Côte d'Ivoire, Togo, Sénégal, assistant IA (RAG) et fiches produits remplies par IA
 - **[GuestConnect](https://getguestconnect.com)** : plateforme de réservation de logements pensée pour l'Afrique, Bénin d'abord
 - **[Melimelody](https://melimelody.com)** : chansons personnalisées générées par IA
 - **[Crushduo](https://crushduo.com)** : site de rencontre
