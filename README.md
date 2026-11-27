@@ -22,5 +22,6 @@ Tech Lead chez EasyVista (plateforme ITSM), j'intègre l'IA générative en prod
 ## Stack
 `Python` · `FastAPI` · `TypeScript` · `Next.js` · `PostgreSQL` · `Docker` · `GitHub Actions` · `LLM APIs` · `RAG`
 
+
 ## Contact
-🌐 [etekawilfried.odacesoft.com](https://etekawilfried.odacesoft.com)
+🌐 [etekawilfried.odacesoft.com](https://etekawilfried.odacesoft.com) · 💼 [LinkedIn](https://www.linkedin.com/in/eteka-wilfried/)
